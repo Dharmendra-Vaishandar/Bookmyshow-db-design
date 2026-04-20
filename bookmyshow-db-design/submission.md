@@ -1,0 +1,2 @@
+Submission guidelines
+Expected output of this assignment a doc with list of all tables, their attributes, few example rows, SQL for P1 and P2 solutions as a PR on Github. Ensure the SQL queries are directly executable on MySQL database.
